@@ -17,7 +17,7 @@ from typing import Any
 
 DEFAULT_ENV_FILE = Path.home() / ".config" / "aura-build" / "minimax.env"
 DEFAULT_BASE_URL = "https://api.minimaxi.com/v1"
-DEFAULT_MODEL = "MiniMax-M3"
+DEFAULT_MODEL = "MiniMax-M4"
 DEFAULT_KEY_FILE = Path.home() / ".config" / "aura-build" / "minimax_api_key"
 
 # CN site only — api.minimax.io returns 401 for this key; never prefer .io

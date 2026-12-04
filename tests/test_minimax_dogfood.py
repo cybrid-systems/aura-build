@@ -44,7 +44,7 @@ def test_llm_refuses_missing_key(monkeypatch, tmp_path):
     env.write_text(
         f"MINIMAX_API_KEY_FILE={missing}\n"
         "MINIMAX_BASE_URL=https://api.minimaxi.com/v1\n"
-        "MINIMAX_MODEL=MiniMax-M3\n",
+        "MINIMAX_MODEL=MiniMax-M4\n",
         encoding="utf-8",
     )
     monkeypatch.delenv("LLM_API_KEY", raising=False)
@@ -74,7 +74,7 @@ def test_closed_loop_mocked_minimax(monkeypatch, tmp_path):
     class FakeCfg:
         api_key = "sk-test-fake-key-not-real"
         base_url = "https://api.minimaxi.com/v1"
-        model = "MiniMax-M3"
+        model = "MiniMax-M4"
         key_file = "/tmp/fake"
         env_file = "/tmp/fake.env"
 
@@ -90,7 +90,7 @@ def test_closed_loop_mocked_minimax(monkeypatch, tmp_path):
         return {
             "ok": True,
             "content": f"```aura\n{FIB_SRC}```",
-            "model": "MiniMax-M3",
+            "model": "MiniMax-M4",
             "error": "",
         }
 
@@ -168,7 +168,7 @@ def test_closed_loop_mocked_greet(monkeypatch, tmp_path):
     class FakeCfg:
         api_key = "sk-test-fake-key-not-real"
         base_url = "https://api.minimaxi.com/v1"
-        model = "MiniMax-M3"
+        model = "MiniMax-M4"
         key_file = "/tmp/fake"
         env_file = "/tmp/fake.env"
 
@@ -184,7 +184,7 @@ def test_closed_loop_mocked_greet(monkeypatch, tmp_path):
         return {
             "ok": True,
             "content": f"```aura\n{GREET_SRC}```",
-            "model": "MiniMax-M3",
+            "model": "MiniMax-M4",
             "error": "",
         }
 
@@ -283,7 +283,7 @@ def test_closed_loop_mocked_calc(monkeypatch, tmp_path):
     class FakeCfg:
         api_key = "sk-test-fake-key-not-real"
         base_url = "https://api.minimaxi.com/v1"
-        model = "MiniMax-M3"
+        model = "MiniMax-M4"
         key_file = "/tmp/fake"
         env_file = "/tmp/fake.env"
 
@@ -299,7 +299,7 @@ def test_closed_loop_mocked_calc(monkeypatch, tmp_path):
         return {
             "ok": True,
             "content": f"```aura\n{CALC_SRC}```",
-            "model": "MiniMax-M3",
+            "model": "MiniMax-M4",
             "error": "",
         }
 
@@ -457,7 +457,7 @@ def test_closed_loop_mocked_kv_via_project(monkeypatch, tmp_path):
     class FakeCfg:
         api_key = "sk-test-fake-key-not-real"
         base_url = "https://api.minimaxi.com/v1"
-        model = "MiniMax-M3"
+        model = "MiniMax-M4"
         key_file = "/tmp/fake"
         env_file = "/tmp/fake.env"
 
@@ -473,7 +473,7 @@ def test_closed_loop_mocked_kv_via_project(monkeypatch, tmp_path):
         return {
             "ok": True,
             "content": f"```aura\n{KV_SRC}```",
-            "model": "MiniMax-M3",
+            "model": "MiniMax-M4",
             "error": "",
         }
 
@@ -518,7 +518,7 @@ def test_project_alone_does_not_inherit_default_fib_label(monkeypatch, tmp_path)
     class FakeCfg:
         api_key = "sk-test-fake-key-not-real"
         base_url = "https://api.minimaxi.com/v1"
-        model = "MiniMax-M3"
+        model = "MiniMax-M4"
         key_file = "/tmp/fake"
         env_file = "/tmp/fake.env"
 
@@ -534,7 +534,7 @@ def test_project_alone_does_not_inherit_default_fib_label(monkeypatch, tmp_path)
         return {
             "ok": True,
             "content": f"```aura\n{KV_SRC}```",
-            "model": "MiniMax-M3",
+            "model": "MiniMax-M4",
             "error": "",
         }
 
@@ -692,7 +692,7 @@ def test_closed_loop_mocked_stack_via_project(monkeypatch, tmp_path):
     class FakeCfg:
         api_key = "sk-test-fake-key-not-real"
         base_url = "https://api.minimaxi.com/v1"
-        model = "MiniMax-M3"
+        model = "MiniMax-M4"
         key_file = "/tmp/fake"
         env_file = "/tmp/fake.env"
 
@@ -708,7 +708,7 @@ def test_closed_loop_mocked_stack_via_project(monkeypatch, tmp_path):
         return {
             "ok": True,
             "content": f"```aura\n{STACK_SRC}```",
-            "model": "MiniMax-M3",
+            "model": "MiniMax-M4",
             "error": "",
         }
 
@@ -889,7 +889,7 @@ def test_closed_loop_mocked_bank_multifile(monkeypatch, tmp_path):
     class FakeCfg:
         api_key = "sk-test-fake-key-not-real"
         base_url = "https://api.minimaxi.com/v1"
-        model = "MiniMax-M3"
+        model = "MiniMax-M4"
         key_file = "/tmp/fake"
         env_file = "/tmp/fake.env"
 
@@ -905,7 +905,7 @@ def test_closed_loop_mocked_bank_multifile(monkeypatch, tmp_path):
         return {
             "ok": True,
             "content": BANK_REPLY,
-            "model": "MiniMax-M3",
+            "model": "MiniMax-M4",
             "error": "",
         }
 
@@ -1131,7 +1131,7 @@ def test_closed_loop_mocked_router_three_files(monkeypatch, tmp_path):
     class FakeCfg:
         api_key = "sk-test-fake-key-not-real"
         base_url = "https://api.minimaxi.com/v1"
-        model = "MiniMax-M3"
+        model = "MiniMax-M4"
         key_file = "/tmp/fake"
         env_file = "/tmp/fake.env"
 
@@ -1147,7 +1147,7 @@ def test_closed_loop_mocked_router_three_files(monkeypatch, tmp_path):
         return {
             "ok": True,
             "content": ROUTER_REPLY,
-            "model": "MiniMax-M3",
+            "model": "MiniMax-M4",
             "error": "",
         }
 
