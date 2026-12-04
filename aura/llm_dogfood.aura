@@ -32,7 +32,7 @@
          (man (if (equal? manifest-path "") #f (ld-read-manifest manifest-path)))
          (prompt (env-get "AURA_BUILD_PROMPT" "minimax dogfood"))
          (out (env-get "AURA_BUILD_OUT" "trajectories/minimax_dogfood.jsonl"))
-         (model (env-get "AURA_BUILD_LLM_MODEL" "MiniMax-M3"))
+         (model (env-get "AURA_BUILD_LLM_MODEL" "MiniMax-M4"))
          (provider (env-get "AURA_BUILD_LLM_PROVIDER" "minimax"))
          (traj-id (env-get "AURA_BUILD_TRAJ_ID" (make-id)))
          (selected (env-get "AURA_BUILD_SELECTED_ID" "wl-0"))

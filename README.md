@@ -348,7 +348,7 @@ Soft Ready detail: [docs/soft-ready-gate.md](docs/soft-ready-gate.md).
 
 ### MiniMax dogfood (Post-M5++) — fixture / regression
 
-Closed loop (CI fixture / regression): **MiniMax-M3** proposes → verify (**prefers live serve session** when available; cold `aura`/`verify.sh` fallback) →
+Closed loop (CI fixture / regression): **MiniMax-M4** proposes → verify (**prefers live serve session** when available; cold `aura`/`verify.sh` fallback) →
 repair via worldlines. **Not** the primary workflow — see optimal-dev-loop.md.
 Python host owns MiniMax HTTP (propose-only); Aura kernel stamps traj.
 
